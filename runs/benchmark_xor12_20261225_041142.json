@@ -1,0 +1,141 @@
+{
+  "kind": "benchmark",
+  "config": {
+    "cmd": "benchmark",
+    "task": "xor12",
+    "m": 16,
+    "k": 6,
+    "cross": 0.3,
+    "zscale": 1.0,
+    "steps": 8,
+    "epochs": 40,
+    "lr": 0.003,
+    "seed": 0,
+    "tasks": [
+      "spiral",
+      "rings",
+      "xor12",
+      "xor20"
+    ],
+    "models": [
+      "fibonacci",
+      "random",
+      "grid",
+      "mlp"
+    ]
+  },
+  "rows": [
+    {
+      "task": "spiral",
+      "model": "fibonacci",
+      "test_acc": 95.75,
+      "params": 4434,
+      "seconds": 18.8
+    },
+    {
+      "task": "spiral",
+      "model": "random",
+      "test_acc": 94.75,
+      "params": 4434,
+      "seconds": 17.4
+    },
+    {
+      "task": "spiral",
+      "model": "grid",
+      "test_acc": 94.38,
+      "params": 4434,
+      "seconds": 17.5
+    },
+    {
+      "task": "spiral",
+      "model": "mlp",
+      "test_acc": 93.75,
+      "params": 4482,
+      "seconds": 3.1
+    },
+    {
+      "task": "rings",
+      "model": "fibonacci",
+      "test_acc": 99.62,
+      "params": 4434,
+      "seconds": 17.5
+    },
+    {
+      "task": "rings",
+      "model": "random",
+      "test_acc": 99.5,
+      "params": 4434,
+      "seconds": 17.5
+    },
+    {
+      "task": "rings",
+      "model": "grid",
+      "test_acc": 99.25,
+      "params": 4434,
+      "seconds": 17.4
+    },
+    {
+      "task": "rings",
+      "model": "mlp",
+      "test_acc": 99.75,
+      "params": 4482,
+      "seconds": 3.1
+    },
+    {
+      "task": "xor12",
+      "model": "fibonacci",
+      "test_acc": 49.88,
+      "params": 4418,
+      "seconds": 23.5
+    },
+    {
+      "task": "xor12",
+      "model": "random",
+      "test_acc": 49.38,
+      "params": 4418,
+      "seconds": 23.4
+    },
+    {
+      "task": "xor12",
+      "model": "grid",
+      "test_acc": 48.5,
+      "params": 4418,
+      "seconds": 23.4
+    },
+    {
+      "task": "xor12",
+      "model": "mlp",
+      "test_acc": 95.25,
+      "params": 5122,
+      "seconds": 3.0
+    },
+    {
+      "task": "xor20",
+      "model": "fibonacci",
+      "test_acc": 50.88,
+      "params": 4418,
+      "seconds": 37.6
+    },
+    {
+      "task": "xor20",
+      "model": "random",
+      "test_acc": 46.5,
+      "params": 4418,
+      "seconds": 37.5
+    },
+    {
+      "task": "xor20",
+      "model": "grid",
+      "test_acc": 48.5,
+      "params": 4418,
+      "seconds": 37.5
+    },
+    {
+      "task": "xor20",
+      "model": "mlp",
+      "test_acc": 50.12,
+      "params": 5634,
+      "seconds": 3.0
+    }
+  ]
+}
