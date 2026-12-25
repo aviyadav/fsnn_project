@@ -144,10 +144,10 @@ Shared by `train.py` and `experiments_rq.py` (`fit`):
 - Results are saved as JSON under `runs/` (CLI) or CSV under `runs/rq/`
   (RQ experiments), and can be re-viewed in the dashboards.
 
-## How to run
+## How to run (PIP)
 
 ```bash
-pip install -r requirements.txt   # torch, numpy, pandas, plotly, streamlit, scikit-learn
+pip install -r requirements.txt   # torch, numpy, pandas, plotly, streamlit, scikit-learn torchvision
 
 # Interactive dashboards
 streamlit run dashboard.py        # geometry, graph, λ₂, training, dynamics, sweep, saved runs
